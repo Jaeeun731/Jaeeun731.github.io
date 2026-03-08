@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jaeeun Jung — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#hero">JJ</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" onclick="closeMenu()">About</a></li>
+        <li><a href="#projects" onclick="closeMenu()">Work</a></li>
+        <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+        <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+        <li><a class="nav-resume-btn" href="Jaeeun_Jung_RBS_Resume_BAIT.pdf" download onclick="closeMenu()">Resume ↓</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Rutgers Business School · Class of 2027</p>
+      <h1 class="hero-name reveal">Jaeeun<br><em>Jung</em></h1>
+      <p class="hero-tagline reveal">Business Analytics student with a passion for leadership,<br>marketing, and building communities that matter.</p>
+      <div class="hero-ctas reveal">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-secondary">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint reveal">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label reveal">About</div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h2>Hello, I'm Jaeeun.</h2>
+          <p>I'm a Business Analytics & Information Technology student at Rutgers Business School with a 3.9 GPA, driven by a genuine curiosity for how data, operations, and human connection intersect.</p>
+          <p>After beginning my academic journey at the University of Utah, I transferred to Rutgers and quickly found my footing — leading the Korean International Student Association as President, growing events, and building community across campus.</p>
+          <p>My background spans customer-facing operations, student leadership, and digital outreach. I'm drawn to roles that blend analytical thinking with creativity and real-world impact.</p>
+        </div>
+        <div class="about-facts reveal">
+          <div class="fact-card">
+            <span class="fact-icon">🎓</span>
+            <div>
+              <strong>Rutgers Business School</strong>
+              <p>B.S. Business Analytics & IT · Expected May 2027</p>
+            </div>
+          </div>
+          <div class="fact-card">
+            <span class="fact-icon">📍</span>
+            <div>
+              <strong>New Brunswick, NJ</strong>
+              <p>Transferred from University of Utah (2023–2025)</p>
+            </div>
+          </div>
+          <div class="fact-card">
+            <span class="fact-icon">✦</span>
+            <div>
+              <strong>GPA 3.9 / 4.0</strong>
+              <p>Consistent academic excellence across institutions</p>
+            </div>
+          </div>
+          <div class="fact-card">
+            <span class="fact-icon">🌐</span>
+            <div>
+              <strong>Bilingual</strong>
+              <p>Korean (native) · English (fluent)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label reveal">Work & Projects</div>
+      <h2 class="section-heading reveal">Selected Work</h2>
+
+      <!-- Featured: KISA Amorepacific -->
+      <div class="featured-project reveal">
+        <div class="featured-img-wrap">
+          <img src="KISA.PNG" alt="KISA × AMOREPACIFIC 2026 Internship Post" />
+          <div class="featured-img-overlay">
+            <span>Student Marketing · Digital Outreach</span>
+          </div>
+        </div>
+        <div class="featured-info">
+          <div class="project-tags">
+            <span class="tag">Instagram Marketing</span>
+            <span class="tag">Student Outreach</span>
+            <span class="tag">Visual Communication</span>
+            <span class="tag">KISA</span>
+          </div>
+          <h3>KISA × AMOREPACIFIC<br>2026 Internship Campaign</h3>
+          <p>As President of Rutgers KISA, I oversee the organization's Instagram presence and student-facing communications. This featured post promoted the 2026 AMOREPACIFIC US Summer Internship Program to the Rutgers community.</p>
+          <p>The post was designed to communicate a clear deadline (March 31st), highlight the brands under the Amorepacific portfolio — including Laneige, Innisfree, and Sulwhasoo — and drive action through a prominent QR code and apply prompt. The visual layout prioritized scannability and urgency, aligned with the program's June 8th–August 14th timeline.</p>
+          <p>This work reflects my approach to student outreach: clear messaging, deadline-based calls-to-action, and content that serves real career development needs for our members.</p>
+          <div class="featured-meta">
+            <span>📸 Published via <strong>@rutgers_kisa</strong></span>
+            <span>📅 February 2026</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Cards -->
+      <div class="project-cards">
+
+        <div class="project-card reveal">
+          <div class="card-header teal-bg">
+            <span class="card-icon">🏛️</span>
+          </div>
+          <div class="card-body">
+            <div class="project-tags">
+              <span class="tag">Leadership</span>
+              <span class="tag">Event Planning</span>
+              <span class="tag">Operations</span>
+            </div>
+            <h4>KISA — President & Executive Director</h4>
+            <p>Led a 12-person executive board to plan and execute 5+ cultural, networking, and academic events per semester, each drawing 50–60 attendees. Managed per-event budgets of ~$2,000, coordinating vendors, venue logistics, and on-site execution from start to finish.</p>
+          </div>
+          <div class="card-foot">Sep 2025 – Present · New Brunswick, NJ</div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="card-header warm-bg">
+            <span class="card-icon">☕</span>
+          </div>
+          <div class="card-body">
+            <div class="project-tags">
+              <span class="tag">Operations</span>
+              <span class="tag">Inventory Management</span>
+              <span class="tag">Customer Service</span>
+            </div>
+            <h4>Paris Baguette — Store Operations</h4>
+            <p>Managed daily operations at a high-volume bakery serving 200+ daily customers in Seoul. Handled POS and cash register accuracy, coordinated weekly inventory orders three times per week, maintained stock records, and assisted with opening/closing procedures.</p>
+          </div>
+          <div class="card-foot">Sep 2021 – Aug 2022 · Seoul, South Korea</div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="card-header sage-bg">
+            <span class="card-icon">🍽️</span>
+          </div>
+          <div class="card-body">
+            <div class="project-tags">
+              <span class="tag">Teamwork</span>
+              <span class="tag">Service Excellence</span>
+              <span class="tag">Communication</span>
+            </div>
+            <h4>Restaurant & Food Service — Team Operations</h4>
+            <p>Delivered food and beverage service to 100+ customers daily at a local restaurant in Seoul, and supported store operations at Subway. Collaborated within a team of 8 staff to streamline service during peak hours, maintaining food safety standards and operational efficiency.</p>
+          </div>
+          <div class="card-foot">Oct 2021 – Dec 2022 · Seoul, South Korea</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label reveal">Capabilities</div>
+      <h2 class="section-heading reveal">Skills</h2>
+      <div class="skills-grid">
+
+        <div class="skill-group reveal">
+          <h4><span class="skill-dot teal"></span>Technical</h4>
+          <ul>
+            <li>Microsoft Excel</li>
+            <li>Microsoft Word & PowerPoint</li>
+            <li>Python (Fundamentals)</li>
+            <li>Data Visualization</li>
+            <li>Business Analytics</li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal">
+          <h4><span class="skill-dot warm"></span>Professional</h4>
+          <ul>
+            <li>Leadership & Team Management</li>
+            <li>Event Planning & Logistics</li>
+            <li>Cross-Cultural Communication</li>
+            <li>Problem-Solving</li>
+            <li>Budget Management</li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal">
+          <h4><span class="skill-dot sage"></span>Marketing & Engagement</h4>
+          <ul>
+            <li>Instagram Content & Outreach</li>
+            <li>Student Community Building</li>
+            <li>Visual Communication</li>
+            <li>Deadline-Based Campaigns</li>
+            <li>Digital Engagement Strategy</li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal">
+          <h4><span class="skill-dot muted"></span>Languages</h4>
+          <ul>
+            <li>Korean — Native</li>
+            <li>English — Fluent</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume">
+    <div class="container">
+      <div class="resume-block reveal">
+        <div class="resume-text">
+          <h2>Resume</h2>
+          <p>Download my full resume for a complete overview of my education, experience, and skills.</p>
+        </div>
+        <a href="Jaeeun_Jung_RBS_Resume_BAIT.pdf" download class="btn-primary btn-large">
+          Download Resume ↓
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label reveal">Contact</div>
+      <h2 class="section-heading reveal">Let's Connect</h2>
+      <p class="contact-sub reveal">I'm actively seeking internship opportunities and love connecting with people in business, analytics, and marketing. Feel free to reach out.</p>
+      <div class="contact-cards reveal">
+        <a href="mailto:jj1198@scarletmail.rutgers.edu" class="contact-card">
+          <span class="contact-icon">✉</span>
+          <div>
+            <strong>Email</strong>
+            <p>jj1198@scarletmail.rutgers.edu</p>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/jaeeun-jung-28875937b" target="_blank" rel="noopener" class="contact-card">
+          <span class="contact-icon">in</span>
+          <div>
+            <strong>LinkedIn</strong>
+            <p>linkedin.com/in/jaeeun-jung-28875937b</p>
+          </div>
+        </a>
+        <a href="tel:8016713637" class="contact-card">
+          <span class="contact-icon">☎</span>
+          <div>
+            <strong>Phone</strong>
+            <p>(801) 671-3637</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <span>© 2026 Jaeeun Jung</span>
+      <span>Rutgers Business School · New Brunswick, NJ</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
